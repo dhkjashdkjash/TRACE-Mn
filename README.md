@@ -153,4 +153,3 @@ $$
 
 The gate closes if any admissible perturbation makes the denominator zero, or if there is only one source group. The radius ranges from 0 to 1 and defaults to 0.5. Increasing the radius can only maintain or reduce the retained fraction. For a regular positive-radius problem, the solver uses a four-dimensional eigendecomposition and 42 bisection steps.
 
-Source labels identify independent sampling programmes. Splitting one programme into several groups can inflate apparent agreement. The gate quantifies residual transfer and does not estimate the probability of an Mn exceedance.
