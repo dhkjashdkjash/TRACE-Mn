@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-mn"
+version = "1.0.0"
+description = "Chemistry-anchored manganese estimation with a minimax replication gate"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26.4,<3",
+    "pandas>=2.2.3,<4",
+    "scipy>=1.12,<2",
+    "scikit-learn>=1.4.2,<2",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["trace_mn"]
+include-package-data = false
